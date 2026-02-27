@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #0f172a;
+    color: #f1f5f9;
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 85%;
+    margin: auto;
+}
+
+header {
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    background: rgba(15,23,42,0.8);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 700;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #f1f5f9;
+    font-weight: 500;
+}
+
+.contact-btn {
+    padding: 8px 18px;
+    background: #38bdf8;
+    border-radius: 20px;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    text-align: center;
+}
+
+.hero-content {
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.hero h3 {
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+.hero p {
+    margin-top: 15px;
+    color: #cbd5e1;
+}
+
+.primary-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: #38bdf8;
+    border-radius: 30px;
+    text-decoration: none;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+.section {
+    padding: 100px 0;
+    text-align: center;
+}
+
+.grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: rgba(56,189,248,0.2);
+}
+
+.project-card {
+    margin-top: 30px;
+    padding: 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 15px;
+}
+
+.contact-box {
+    background: rgba(255,255,255,0.05);
+    padding: 40px;
+    border-radius: 15px;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background: #020617;
+    font-size: 14px;
+}
